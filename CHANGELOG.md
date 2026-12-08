@@ -1,6 +1,10 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## 1.5.0
+### CHANGED
+- The Google provider constraint allows the 8 major, `>= 6.8, < 9` (was `< 8`); validated on 6.8.0 and 8.12.0. A caller on 7.x plans the same resources with the same values.
+
 ## 1.4.0
 ### ADDED
 - `gha_sa_refs`: limits who may act as the default service account to workflows running for the given git refs (e.g. `refs/heads/main`), so a pull request's workflow can't. Empty (the default) keeps every ref allowed, as before.

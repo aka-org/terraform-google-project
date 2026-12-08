@@ -37,7 +37,7 @@ A Terraform module to automate the creation and configuration of a Google Cloud 
 ## Requirements
 
 - [Terraform](https://www.terraform.io/downloads.html) >= 1.11.4
-- [Google Cloud Provider](https://registry.terraform.io/providers/hashicorp/google/latest/docs) >= 6.8, < 8 (checked on 6.8.0 and the latest 7.x)
+- [Google Cloud Provider](https://registry.terraform.io/providers/hashicorp/google/latest/docs) >= 6.8, < 9 (checked on 6.8.0 and the latest 8.x)
 - The `random` (>= 3.0) and `local` (>= 2.0) providers
 - Google Cloud billing account and permissions to create projects and resources
 
